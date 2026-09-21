@@ -3,9 +3,9 @@
 ## Controle de Versões
 | Versão | Data | Autor | Descrição da Revisão |
 | :-: | :-: | :-: | :-: |
-| 1.0 | 26/08/2026 | Equipe do Projeto |   Formação da equipe |
-| 1.1 | [Data] | Equipe do Projeto | Apresentação do Tema |
-| 1.2 | 21/09/2026 | Gustavo Vidal |    Elaboração da TAP |
+| 1.0 | 10/08/2026 | Equipe do Projeto | Formação da equipe |
+| 1.1 | 25/08/2026 | Equipe do Projeto | Apresentação do Tema |
+| 1.2 | 21/09/2026 | Gustavo Vidal | Elaboração da TAP |
 
 ## Objetivo do Projeto
 Desenvolver o **Materna**, uma solução composta por uma aplicação mobile destinada às doadoras de leite materno e uma aplicação web destinada às instituições competentes para coleta, armazenamento, gerenciamento e distribuição de leite humano. O projeto tem como objetivo estabelecer uma conexão e organizar o processo entre potenciais doadoras e instituições, permitindo o gerenciamento de jornadas, campanhas, locais e demais informações relacionadas ao processo de doação.
@@ -36,11 +36,11 @@ A solução deverá contemplar os seguintes componentes:
 ## Equipe do Projeto
 | Integrante | Função |
 | :- | :- |
-| Bruno Haddad Alves | Desenvolvedor de Banco de Dados / Desenvolvedor Back-End / Desenvolvedor Mobile |
-| Cosme Cruz Ribeiro | Desenvolvedor de Banco de Dados / Desenvolvedor Back-End / Desenvolvedor Mobile |
+| Bruno Haddad Alves | Desenvolvedor Back-End, Desenvolvedor de Banco de Dados, Desenvolvedor Mobile |
+| Cosme Cruz Ribeiro | Desenvolvedor de Banco de Dados, Desenvolvedor Back-End, Desenvolvedor Mobile |
 | Estela Rufino Brito | Desenvolvedora Front-End |
 | Evellyn Santiago de Souza | Desenvolvedora Front-End |
-| Gustavo Vidal de Abreu | Gestor do Projeto / Desenvolvedor Back-End / Desenvolvedor Mobile |
+| Gustavo Vidal de Abreu | Gestor do Projeto, Desenvolvedor Back-End, Desenvolvedor Mobile |
 
 ## Gerentes do Projeto
 * Fernando Leonid Careaga Camelo
@@ -50,8 +50,8 @@ A solução deverá contemplar os seguintes componentes:
 ## Patrocinador(es)
 | Nome | Função | Empresa |
 | :- | :-: | :- |
-| Érica | - | Lactare |
-| Marisa | - | Lactare |
+| Érica | Enfermeira | Lactare |
+| Mariza Brandão | Recepcionista | Lactare |
 
 ## Premissas e Restrições
 O projeto será desenvolvido como Trabalho de Conclusão de Curso em Desenvolvimento de Sistemas, tendo como base a documentação elaborada pela equipe e as orientações fornecidas pelos gerentes do projeto responsáveis pelo acompanhamento.
@@ -93,9 +93,9 @@ A aplicação mobile será destinada às doadoras, enquanto a aplicação web se
 | Modelagem Conceitual do Banco de Dados | 17/09/2026 |
 | Modelagem Lógica do Banco de Dados  | - |
 | Desenvolvimento dos Scripts do Banco de Dados | - |
-| Desenvolvimento do Back-end                   | - |
-| Desenvolvimento da Aplicação Mobile           | - |
-| Desenvolvimento da Aplicação Web              | - |
+| Desenvolvimento do Back-end | - |
+| Desenvolvimento da Aplicação Mobile | - |
+| Desenvolvimento da Aplicação Web | - |
 | Integração dos Componentes | - |
 | Testes | - |
 | Entrega Final | - |
