@@ -38,9 +38,9 @@ A solução deverá contemplar os seguintes componentes:
 | :- | :- |
 | Bruno Haddad Alves | Desenvolvedor Back-End, Desenvolvedor de Banco de Dados, Desenvolvedor Mobile |
 | Cosme Cruz Ribeiro | Desenvolvedor de Banco de Dados, Desenvolvedor Back-End, Desenvolvedor Mobile |
-| Estela Rufino Brito | Desenvolvedora Front-End |
-| Evellyn Santiago de Souza | Desenvolvedora Front-End |
-| Gustavo Vidal de Abreu | Gestor do Projeto, Desenvolvedor Back-End, Desenvolvedor Mobile |
+| Estela Rufino Brito | Desenvolvedora Front-End, Analista de Requisitos |
+| Evellyn Santiago de Souza | Desenvolvedora Front-End, Analista de Requisitos |
+| Gustavo Vidal de Abreu | Gestor do Projeto, Desenvolvedor Back-End, Desenvolvedor Mobile, Analista de Requisitos |
 
 ## Gerentes do Projeto
 * Fernando Leonid Careaga Camelo
