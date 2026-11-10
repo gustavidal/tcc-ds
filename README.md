@@ -3,11 +3,11 @@
 ## Trabalho de Conclusão de Curso em Desenvolvimento de Sistemas
 Somos a **TechBridge** e o **Materna** é o projeto desenvolvido como Trabalho de Conclusão de Curso em Desenvolvimento de Sistemas.
 
-![Logotipo TechBridge (Empresa)](./logo//logo-techbridge.jpeg)
+<img src="./logo/logo-techbridge.jpeg" width="50%">
 
 O projeto tem como objetivo estabelecer uma conexão e organização entre potenciais doadoras de leite materno e instituições competentes para a coleta, armazenamento, gerenciamento e distribuição de leite humano.
 
-![Logotipo Materna (Projeto)](./logo/logo-materna.jpeg)
+<img src="./logo/logo-materna.jpeg" width="50%">
 
 ---
 
