@@ -1,9 +1,13 @@
 ﻿# Materna
 
 ## Trabalho de Conclusão de Curso em Desenvolvimento de Sistemas
-O **Materna** é o projeto desenvolvido como Trabalho de Conclusão de Curso em Desenvolvimento de Sistemas.
+Somos a **TechBridge** e o **Materna** é o projeto desenvolvido como Trabalho de Conclusão de Curso em Desenvolvimento de Sistemas.
+
+![Logotipo TechBridge (Empresa)](./logo//logo-techbridge.jpeg)
 
 O projeto tem como objetivo estabelecer uma conexão e organização entre potenciais doadoras de leite materno e instituições competentes para a coleta, armazenamento, gerenciamento e distribuição de leite humano.
+
+![Logotipo Materna (Projeto)](./logo/logo-materna.jpeg)
 
 ---
 
@@ -40,13 +44,13 @@ O diretório contém as etapas do projeto que serão utilizadas para acompanhame
 ---
 
 ## 👥 Integrantes do Grupo
-| Nome | GitHub |
-| :- | :- |
-| Bruno Haddad Alves | [Alveszx1](https://github.com/Alveszx1) |
-| Cosme Cruz Ribeiro | [0xCosme](https://github.com/0xCosme) |
-| Estela Rufino Brito | [EstRufi](https://github.com/EstRufi) |
-| Evellyn Santiago de Souza | [evlynwn](https://github.com/evlynwn) |
-| Gustavo Vidal de Abreu | [gustavidal](https://github.com/gustavidal) |
+| Nome | GitHub | LinkedIn |
+| :- | :-: | :-: |
+| Bruno Haddad Alves | [Alveszx1](https://github.com/Alveszx1) | [LinkedIn](https://www.linkedin.com/in/brunohaddadalves/) |
+| Cosme Cruz Ribeiro | [0xCosme](https://github.com/0xCosme) | [LinkedIn](https://www.linkedin.com/in/cosme-ribeiro/) |
+| Estela Rufino Brito | [EstRufi](https://github.com/EstRufi) | [LinkedIn](https://www.linkedin.com/in/estela-rufino/) |
+| Evellyn Santiago de Souza | [evlynwn](https://github.com/evlynwn) | - |
+| Gustavo Vidal de Abreu | [gustavidal](https://github.com/gustavidal) | [LinkedIn](https://www.linkedin.com/in/gustavvidal/) |
 
 ---
 
