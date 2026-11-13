@@ -97,7 +97,7 @@ Toda a documentação acadêmica e os materiais de desenvolvimento estão dispon
 | Bruno Haddad Alves | Backend | [Alveszx1](https://github.com/Alveszx1) | [LinkedIn](https://www.linkedin.com/in/brunohaddadalves/) |
 | Cosme Cruz Ribeiro | Banco de Dados e Microserviços | [0xCosme](https://github.com/0xCosme) | [LinkedIn](https://www.linkedin.com/in/cosme-ribeiro/) |
 | Estela Rufino Brito | Frontend e Requisitos | [EstRufi](https://github.com/EstRufi) | [LinkedIn](https://www.linkedin.com/in/estela-rufino/) |
-| Evellyn Santiago de Souza | Frontend e Requisitos | [evlynwn](https://github.com/evlynwn) | — |
+| Evellyn Santiago de Souza | Frontend e Requisitos | [evlynwn](https://github.com/evlynwn) | [LinkedIn](http://linkedin.com/in/evellyn-santiago-b6b5a5382/) |
 | Gustavo Vidal de Abreu | Gestão e Mobile | [gustavidal](https://github.com/gustavidal) | [LinkedIn](https://www.linkedin.com/in/gustavvidal/) |
 
 ---
