@@ -78,7 +78,8 @@ Toda a documentação acadêmica e os materiais de desenvolvimento estão dispon
 
 | Plataforma | Repositório |
 | :--- | :--- |
-| Backend | [Materna API](https://github.com/0xCosme/Materna-API) |
+| Backend | [Materna Backend](https://github.com/Alveszx1/materna-backend) |
+| Microserviços | [Materna Microserviços](https://github.com/0xCosme/Materna-API) |
 | Frontend | [Materna Web](https://github.com/EstRufi/Materna-Front_End) |
 | Mobile | [Materna Mobile](https://github.com/gustavidal/materna-mobile) |
 
