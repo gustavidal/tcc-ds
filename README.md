@@ -29,6 +29,46 @@ A solução é composta por duas plataformas integradas:
 
 ---
 
+## 🧭 Navegação do Ecossistema
+
+| Você é... | Comece por |
+| :--- | :--- |
+| Gestor ou avaliador | Este README e a [documentação acadêmica](https://drive.google.com/drive/folders/1JHWTCX9ZNokSDTzxujf3_-QUXlZMfTwH?usp=sharing) |
+| Desenvolvedor da plataforma web | [Materna Web](https://github.com/EstRufi/Materna-Front_End) |
+| Desenvolvedor mobile | [Materna Mobile](https://github.com/gustavidal/materna-mobile) |
+| Desenvolvedor do servidor | [Materna Backend](https://github.com/Alveszx1/materna-backend) |
+| Responsável por banco e integrações | [Materna Microserviços](https://github.com/0xCosme/Materna-API) |
+
+---
+
+## 🏗️ Arquitetura da Solução
+
+```text
+                         ┌──────────────────────┐
+                         │  Materna Mobile      │
+                         │  Kotlin + Compose    │
+                         │  Doadoras            │
+                         └──────────┬───────────┘
+                                    │ REST
+                                    ▼
+┌──────────────────────┐   ┌──────────────────────┐   ┌──────────────────────┐
+│  Materna Web         │──▶│  Materna Backend     │──▶│  Banco de Dados      │
+│  Vue.js              │   │  Node.js / API       │   │  MySQL               │
+│  Instituições        │   │                      │   │                      │
+└──────────────────────┘   └──────────┬───────────┘   └──────────────────────┘
+                                      │ REST
+                                      ▼
+                            ┌──────────────────────┐
+                            │  Materna             │
+                            │  Microserviços        │
+                            │  Go / integrações     │
+                            └──────────────────────┘
+```
+
+Cada repositório mantém uma responsabilidade específica. Os clientes web e mobile consumem os serviços da API principal, enquanto os microserviços concentram integrações e processos independentes da plataforma.
+
+---
+
 ## 🎬 Vídeo Pitch
 
 <div align="center">
